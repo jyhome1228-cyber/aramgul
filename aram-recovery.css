@@ -1,0 +1,29 @@
+/* Temporary layout recovery while original A22 base styles are being migrated. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:100px}
+body{margin:0;background:#fff;color:#202020;font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;word-break:keep-all;letter-spacing:-.025em}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+img{max-width:100%}
+body>header>.header-inner{max-width:1344px!important;width:calc(100% - 96px)!important;min-height:76px!important;flex-direction:row!important;justify-content:space-between!important;padding:8px 0!important;gap:32px!important}
+body>header .brand-link .mark,body>header .brand-link .mark img{width:76px!important;height:58px!important}
+body>header nav.aram-nav{display:flex!important;gap:30px!important}
+body>header nav.aram-nav>a{white-space:nowrap;text-decoration:none!important;font-size:15px!important}
+body>main,body>main#home,body>main.page-main,body>.page-intro,body>.home-tool-sections{width:calc(100% - 96px)!important;max-width:1344px!important;margin-inline:auto!important;padding-inline:0!important}
+#home .a20-hero{margin-inline:auto;padding-block:72px;gap:clamp(32px,6vw,96px)}
+#home .a20-copy h1{margin:0 0 20px;font-size:clamp(30px,3vw,42px)!important;line-height:1.36!important;font-weight:750}
+#home .a20-copy p{max-width:620px}
+#home .a20-actions a{min-height:48px;height:auto;padding:12px 20px;text-decoration:none!important}
+#home .a20-preview>a{text-decoration:none!important}
+#home .a20-section h2,#home .home-section-heading h2{font-size:24px!important;line-height:1.45!important}
+#home .a20-services>a{text-decoration:none!important}
+.card,.expression-card{min-width:0;border:1px solid #dfe5eb;border-radius:8px;background:#fff;padding:24px}
+textarea{display:block;width:100%;min-height:220px;padding:16px;border:1px solid #dfe5eb;border-radius:6px;resize:vertical}
+input:not([type=checkbox]):not([type=radio]){max-width:100%;padding:10px 12px;border:1px solid #dfe5eb;border-radius:6px}
+.tool-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+.editor-actions,.result-actions,.criterion-options{display:flex;gap:8px;flex-wrap:wrap}
+.tool-button,.criterion-option{padding:8px 12px;border:1px solid #dfe5eb;background:white;border-radius:6px;color:#182544}
+.criterion-option.active{background:#182544;color:white}
+footer.site-footer{border-top:1px solid #dfe5eb;padding:32px 48px}
+@media(max-width:700px){body>header>.header-inner{width:calc(100% - 32px)!important;flex-direction:column!important;gap:4px!important;min-height:0!important}body>header nav.aram-nav{width:100%!important;justify-content:space-between!important;gap:4px!important}body>header nav.aram-nav>a{font-size:12px!important;white-space:normal}body>main,body>main#home,body>main.page-main,body>.page-intro,body>.home-tool-sections{width:calc(100% - 32px)!important}#home .a20-hero{padding-block:36px;gap:24px} .card,.expression-card{padding:16px}footer.site-footer{padding:24px 16px}}
