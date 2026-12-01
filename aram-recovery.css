@@ -94,3 +94,19 @@ body>.site-footer .footer-nav-group a:hover{color:#3468bd!important;text-decorat
 .checker-spinner,.is-checking::before{content:"";display:inline-block;box-sizing:border-box;width:18px;height:18px;flex:0 0 18px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:checker-spin .75s linear infinite}
 @keyframes checker-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.checker-spinner,.is-checking::before{animation-duration:2s}}
 .checker-summary{margin:20px 0 12px;font-size:18px!important}.checker-correction{padding:16px 0;border-top:1px solid #dfe5eb;overflow-wrap:anywhere}.checker-correction strong{color:#182544}.checker-correction p,.checker-detail{font-size:14px;color:#515d70;margin:6px 0}.site-toast.show{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:1200;max-width:90vw;padding:12px 18px;background:#182544;color:white;border-radius:6px;font-size:14px}.check:disabled{opacity:.65;cursor:not-allowed}
+
+/* Service catalog: editorial descriptions, examples and clear actions. */
+#home .service-catalog{align-items:stretch;gap:16px}
+#home .service-catalog-item{min-width:0;display:flex;flex-direction:column;padding:24px;border:1px solid #dfe5eb;border-radius:6px;background:white}
+#home .service-catalog-item h3{font-size:19px!important;margin:0 0 10px}
+#home .service-catalog-item>p{line-height:1.7;margin:0 0 18px;color:#515d70}
+#home .service-example{padding:14px 0;border-block:1px solid #dfe5eb;margin-top:auto}
+#home .service-example strong{font-size:13px;color:#182544}
+#home .service-example p{margin:6px 0 0;color:#202020;font-size:14px}
+#home .service-catalog-item details{font-size:14px;color:#515d70;padding:14px 0}
+#home .service-catalog-item summary{cursor:pointer;font-weight:600;color:#182544}
+#home .service-catalog-item details p{margin:8px 0 0}
+#home .service-catalog-item .service-start{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 12px;margin-top:4px;border:1px solid #182544;border-radius:4px;color:#182544;background:white;font-size:14px;font-weight:650;text-align:center}
+#home .service-catalog-item .service-start:hover{background:#f2f5fa;color:#3468bd;border-color:#3468bd}
+#checker,#refinePanel{scroll-margin-top:120px}
+@media(max-width:700px){#home .service-catalog-item{padding:18px}#home .service-catalog{gap:12px}}
