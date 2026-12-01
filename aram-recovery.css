@@ -110,3 +110,26 @@ body>.site-footer .footer-nav-group a:hover{color:#3468bd!important;text-decorat
 #home .service-catalog-item .service-start:hover{background:#f2f5fa;color:#3468bd;border-color:#3468bd}
 #checker,#refinePanel{scroll-margin-top:120px}
 @media(max-width:700px){#home .service-catalog-item{padding:18px}#home .service-catalog{gap:12px}}
+
+/* Shared page navigation motion: progressive enhancement, no artificial delay. */
+@view-transition { navigation: auto; }
+@keyframes aram-page-in { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@keyframes aram-page-out { from { opacity:1; } to { opacity:0; } }
+@supports (view-transition-name: none) {
+ body > header { view-transition-name:aram-header; }
+ body > main { view-transition-name:aram-content; }
+ body > footer.site-footer { view-transition-name:aram-footer; }
+ ::view-transition-old(root),::view-transition-new(root),
+ ::view-transition-old(aram-header),::view-transition-new(aram-header),
+ ::view-transition-old(aram-footer),::view-transition-new(aram-footer) { animation:none; mix-blend-mode:normal; }
+ ::view-transition-old(aram-content) { animation:aram-page-out 100ms ease both; }
+ ::view-transition-new(aram-content) { animation:aram-page-in 240ms cubic-bezier(.2,.65,.3,1) both; }
+}
+@supports not (view-transition-name: none) {
+ body > main { animation:aram-page-in 240ms cubic-bezier(.2,.65,.3,1) both; }
+}
+@media (prefers-reduced-motion: reduce) {
+ body > main { animation:none!important; }
+ @view-transition { navigation:none; }
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) { animation:none!important; }
+}
