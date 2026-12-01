@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="aram-workspace-a21.css">
 <link rel="stylesheet" href="aram-mobile-a22.css">
 <link rel="stylesheet" href="./aram-recovery.css">
+<link rel="stylesheet" href="./aram-expression-search.css?v=1">
 </head>
 <body class="checker-a21">
 <header><div class="header-inner"><a class="brand-link" href="./" aria-label="아람글 홈"><div class="mark"><img src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261031-130006-2026-10-31-9-51-35-4847c5f2.webp" width="98" height="77" alt="아람글 로고"></div></a><nav class="aram-nav" aria-label="주요 메뉴"><a class="aram-nav-item" aria-current="page" href="./checker.html">맞춤법 검사</a><a class="aram-nav-item" href="./expression.html">표현 검색</a><a class="aram-nav-item" href="./archive.html">표현 아카이브</a><a class="aram-nav-item" href="./abouts.html">아람글 소개</a></nav></div></header>
@@ -31,7 +32,7 @@
     <button id="expressionSearchButton" type="submit"><svg class="search-button-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>검색</button>
   </form>
   <div class="expression-hint">검사 결과의 교정 근거와 같은 규칙·사전 계층을 사용합니다. 사전 연결이 없을 때는 아람글에 등록된 표현 데이터만 표시합니다.</div>
-  <div class="expression-results" id="expressionResults" aria-live="polite"></div>
+  <div class="expression-quick" aria-label="추천 표현"><button type="button" data-expression="늘이다">늘이다</button><button type="button" data-expression="부치다">부치다</button><button type="button" data-expression="왠지">왠지</button><button type="button" data-expression="할 수">할 수</button><button type="button" data-expression="돼요">돼요</button><button type="button" data-expression="며칠">며칠</button></div><div class="expression-results" id="expressionResults" aria-live="polite"></div>
 </section>
 
 <section class="checker-section" id="checker" aria-labelledby="checkerTitle">
@@ -86,6 +87,7 @@
   <button class="guide-confirm" type="button" id="confirmGuide">시작하기</button>
 </dialog>
 <script src="aram-tools.js"></script>
+<script src="./aram-expression-search.js?v=1"></script>
 <script type="module" src="aram-refine-ui.js"></script>
 <script type="module" src="aram-diagnosis-ui.js"></script>
 </body>
