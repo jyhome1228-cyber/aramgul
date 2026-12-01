@@ -85,3 +85,12 @@ body>header nav.aram-nav>a.aram-nav-item,body>header nav.aram-nav>a.aram-nav-ite
 body>header nav.aram-nav>a.aram-nav-item:hover,body>header nav.aram-nav>a.aram-nav-item:focus-visible,body>header nav.aram-nav>a.aram-nav-item[aria-current=page]{color:#3468bd!important;-webkit-text-fill-color:currentColor!important;border-bottom:0!important;box-shadow:none!important;text-decoration:none!important}
 body>header nav.aram-nav>a.aram-nav-item::before,body>header nav.aram-nav>a.aram-nav-item::after{content:none!important;display:none!important}
 body>.site-footer .footer-nav-group a:hover{color:#3468bd!important;text-decoration:none!important}
+
+/* Checker feedback and validation */
+.checker-message{padding:16px 18px;border:1px solid #dfe5eb;background:#f7f9fc;border-radius:6px;color:#515d70;font-size:14px;line-height:1.65}
+.checker-message.warning{border-color:#e2d6bc;background:#fbf8f1;color:#73521f}
+.status[data-state=warning]{color:#886123!important}.status[data-state=loading]{color:#3468bd!important}.status[data-state=success]{color:#27694f!important}
+.checker-loading{display:flex;align-items:center;gap:12px;padding:20px 16px;background:#f5f7fa;border-radius:6px;color:#182544;font-size:14px}
+.checker-spinner,.is-checking::before{content:"";display:inline-block;box-sizing:border-box;width:18px;height:18px;flex:0 0 18px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:checker-spin .75s linear infinite}
+@keyframes checker-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.checker-spinner,.is-checking::before{animation-duration:2s}}
+.checker-summary{margin:20px 0 12px;font-size:18px!important}.checker-correction{padding:16px 0;border-top:1px solid #dfe5eb;overflow-wrap:anywhere}.checker-correction strong{color:#182544}.checker-correction p,.checker-detail{font-size:14px;color:#515d70;margin:6px 0}.site-toast.show{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:1200;max-width:90vw;padding:12px 18px;background:#182544;color:white;border-radius:6px;font-size:14px}.check:disabled{opacity:.65;cursor:not-allowed}
