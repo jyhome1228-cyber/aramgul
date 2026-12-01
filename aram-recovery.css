@@ -133,3 +133,33 @@ body>.site-footer .footer-nav-group a:hover{color:#3468bd!important;text-decorat
  @view-transition { navigation:none; }
  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) { animation:none!important; }
 }
+
+/* Checker: progressive disclosure and compact, aligned editing workspace. */
+.checker-a21 .checker-section{margin-top:0!important}
+.checker-a21 .checker-section>.card{padding:24px!important}
+.checker-a21 .criterion-bar{padding:0 0 16px!important;margin:0 0 20px!important}
+.checker-a21 .criterion-option{min-height:40px!important}
+.checker-a21 .workspace-grid{gap:0!important;align-items:stretch!important}
+.checker-a21 .workspace-grid>.editor,.checker-a21 .workspace-grid>.result{padding:0 20px 16px!important}
+.checker-a21 .workspace-grid>.editor{padding-left:0!important}
+.checker-a21 .workspace-grid>.result{padding-right:0!important;background:#fff!important}
+.checker-a21 .workspace-heading,.checker-a21 .result-head{min-height:32px;margin-bottom:12px!important}
+.checker-a21 textarea#text,.checker-a21 textarea.edit-result{min-height:260px!important;height:260px!important}
+.checker-a21 .editor-bottom{display:grid!important;grid-template-columns:1fr auto;gap:12px!important}
+.checker-a21 .editor-bottom .editor-actions{grid-column:1/-1;margin:0!important;gap:8px!important}
+.checker-a21 .editor-bottom .count{margin:0!important;justify-self:start}
+.checker-a21 .editor-bottom .check{justify-self:end;margin:0!important;min-width:132px}
+.checker-a21 #result[data-ready=false] .result-actions,.checker-a21 #result[data-ready=false] .edit-result,.checker-a21 #result[data-ready=false] .result-after-actions{display:none!important}
+.checker-a21 #result[data-ready=false] #resultContent{min-height:260px!important;display:flex!important;justify-content:center;align-items:center;border:1px solid #dfe5eb;border-radius:6px;background:#f7f9fc;margin:0!important;padding:24px;text-align:center}
+.checker-a21 #result[data-ready=false] #resultContent .checker-message{border:0;background:none;padding:0}
+.checker-a21 #result[data-ready=true]{display:flex!important;flex-direction:column}
+.checker-a21 #result[data-ready=true] .result-actions{order:3;margin:12px 0 0!important}
+.checker-a21 #result[data-ready=true] .result-after-actions{order:4}
+.checker-a21 #result[data-ready=true] #resultContent{order:5}
+.checker-extra{border:1px solid #dfe5eb;border-radius:6px;margin:20px 0 0;padding:0 18px;background:#fff}
+.checker-extra>summary{cursor:pointer;padding:18px 0;color:#182544;font-weight:650;font-size:16px}
+.checker-extra>summary span{font-weight:400;font-size:13px;color:#515d70;margin-left:12px}
+.checker-extra .workspace-tools{padding:0 0 18px!important;border:0!important}
+.checker-extra .expression-card{margin-bottom:18px!important}
+@media(max-width:1000px){.checker-a21 .workspace-grid>.editor,.checker-a21 .workspace-grid>.result{padding:0 0 16px!important;border-left:0!important}.checker-a21 .workspace-grid>.result{padding-top:18px!important;border-top:1px solid #dfe5eb!important}.checker-a21 #result[data-ready=false] #resultContent{min-height:100px!important}.checker-extra>summary span{display:block;margin-left:0}}
+@media(max-width:700px){.checker-a21 .checker-section>.card{padding:16px!important}.checker-a21 .editor-bottom .check{width:auto!important}.checker-a21 textarea#text{height:220px!important;min-height:220px!important}.checker-extra{padding:0 12px}}
