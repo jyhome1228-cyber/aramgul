@@ -33,3 +33,13 @@
 .expression-sources .expression-source:hover{color:#3468bd;border-color:#3468bd}
 @media(min-width:1000px){.expression-search-page .dictionary-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
 @media(max-width:700px){.expression-search-page .page-intro{padding:30px 0 20px!important}.expression-search-page .page-intro h1{font-size:28px!important}.expression-search-page #expressionSearchButton{min-width:72px!important}.expression-filters{gap:4px 14px;margin-top:18px}.expression-filter{font-size:14px}.dictionary-list .expression-entry h3{font-size:20px!important}}
+
+/* D10 keyboard-accessible autocomplete */
+.expression-suggestions{border:1px solid #dfe5eb;border-radius:6px;background:#fff;margin:6px 0 12px;overflow:hidden}
+.expression-suggestions[hidden]{display:none!important}
+.expression-suggestion{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;cursor:pointer;border-bottom:1px solid #edf0f4}
+.expression-suggestion:last-child{border-bottom:0}
+.expression-suggestion strong{font-size:15px;font-weight:600;color:#182544}
+.expression-suggestion span{font-size:13px;color:#515d70}
+.expression-suggestion:hover,.expression-suggestion[aria-selected=true]{background:#f4f6f9}
+.expression-data-status,.expression-meta{font-size:13px;color:#515d70;margin:12px 0}
