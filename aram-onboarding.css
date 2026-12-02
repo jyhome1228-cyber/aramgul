@@ -1,0 +1,34 @@
+/* U07 onboarding: isolated native dialog */
+body>dialog#aramWelcome{position:fixed!important;inset:0!important;margin:auto!important;padding:0!important;width:min(600px,calc(100% - 40px))!important;max-width:none!important;max-height:88vh!important;max-height:88dvh!important;border:1px solid #dfe5eb!important;border-radius:8px!important;background:white!important;color:#182544;box-sizing:border-box;overflow:hidden!important;box-shadow:0 16px 64px #18254426}
+body>dialog#aramWelcome[open]{display:flex!important;flex-direction:column}
+#aramWelcome::backdrop{background:rgba(17,27,45,.46)}
+#aramWelcome .welcome-head,#aramWelcome .welcome-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 28px;flex:none}
+#aramWelcome .welcome-head{border-bottom:1px solid #dfe5eb}
+#aramWelcome .welcome-head img{width:52px;height:40px;object-fit:contain}
+#aramWelcome .welcome-progress{margin-left:auto;font-size:13px;color:#515d70;font-variant-numeric:tabular-nums}
+#aramWelcome .welcome-close{width:44px;height:44px;border:0;background:transparent;color:#182544;font-size:25px;line-height:1}
+#aramWelcome #welcomePanel{padding:28px;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+#aramWelcome h2{font-size:25px!important;line-height:1.4!important;margin:0 0 16px;color:#182544;letter-spacing:-.035em}
+#aramWelcome p{font-size:15px;line-height:1.75;margin:0 0 12px;color:#343e50;overflow-wrap:anywhere}
+#aramWelcome label{display:block;font-size:13px;font-weight:650;margin:18px 0 8px}
+#aramWelcome textarea{display:block;width:100%;min-height:112px;resize:vertical;padding:14px;border:1px solid #cbd3df;border-radius:5px;font-size:16px;line-height:1.7;background:white;color:#202020;margin:0 0 12px}
+#aramWelcome button{font:inherit;cursor:pointer}
+#aramWelcome button:disabled{opacity:.45;cursor:not-allowed}
+#aramWelcome .welcome-primary,#aramWelcome .welcome-secondary{border:1px solid #182544;border-radius:5px;padding:10px 16px;min-height:44px;font-size:14px;font-weight:650}
+#aramWelcome .welcome-primary{background:#182544;color:white}
+#aramWelcome .welcome-secondary{background:white;color:#182544}
+#aramWelcome .welcome-skip{border:0;background:transparent;color:#515d70;padding:10px 0;min-height:44px;font-size:14px}
+#aramWelcome .welcome-footer{border-top:1px solid #dfe5eb}
+#aramWelcome .welcome-actions{display:flex;gap:8px;align-items:center}
+#aramWelcome .welcome-visual,#aramWelcome .welcome-result{display:flex;flex-direction:column;gap:8px;background:#f4f6f9;padding:22px;margin:16px 0}
+#aramWelcome .welcome-visual{font-size:21px;font-weight:650}
+#aramWelcome .welcome-wrong{color:#a33b37;text-decoration:line-through}
+#aramWelcome .welcome-correct{color:#194c9b;font-weight:650}
+#aramWelcome .welcome-small{font-size:13px;color:#515d70;margin-bottom:3px}
+#aramWelcome .welcome-finding{border-top:1px solid #dfe5eb;padding:14px 0}
+#aramWelcome .welcome-finding p{margin:4px 0 0;font-size:14px}
+#aramWelcome .welcome-status{font-size:13px;margin:10px 0 0;min-height:22px}
+#welcomeReplay{background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer}
+#welcomeReplay:hover{color:#3468bd}
+@media(max-width:700px){body>dialog#aramWelcome{width:calc(100% - 24px)!important;max-height:90vh!important;max-height:90dvh!important}#aramWelcome .welcome-head,#aramWelcome .welcome-footer{padding:12px 18px}#aramWelcome #welcomePanel{padding:20px 18px}#aramWelcome h2{font-size:21px!important}#aramWelcome .welcome-visual{font-size:19px;padding:16px}#aramWelcome .welcome-primary,#aramWelcome .welcome-secondary{padding:10px 12px}}
+@media(prefers-reduced-motion:no-preference){#aramWelcome[open]{animation:welcome-enter .18s ease-out}@keyframes welcome-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
