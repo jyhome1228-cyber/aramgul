@@ -18,3 +18,26 @@
 .archive-page .archive-filters button{min-height:44px}
 @media(max-width:700px){.archive-page .archive-controls{align-items:stretch}.archive-page .archive-filters{gap:2px 16px}.archive-page .archive-filters button{padding:8px 0}.archive-page .archive-search{min-width:0}.archive-page .archive-search input{font-size:16px}.archive-page .archive-grid{gap:24px}.archive-page .archive-typography{aspect-ratio:16/7;padding:16px;font-size:clamp(24px,7vw,32px)}.archive-page .archive-entry-body{padding-top:14px}.archive-page .archive-entry h2{font-size:19px!important}.archive-page .archive-excerpt{font-size:14px}.archive-page .archive-pagination{gap:4px;margin-top:24px}.archive-pagination button{min-width:36px;padding:8px}.archive-page .archive-article-lead{font-size:16px}.archive-page .archive-article-visual{padding:18px;font-size:clamp(26px,7vw,38px)}.archive-page .archive-article-section{padding:20px 0}.archive-page .archive-article-example,.archive-page .archive-article-comparison,.archive-page .archive-linked-expressions{padding:16px}}
 @media(prefers-reduced-motion:reduce){.archive-typography{transition:none}}
+
+/* Archive article modal: independent from shared page/card geometry. */
+body.archive-page>dialog#archiveModal{position:fixed!important;inset:0!important;margin:auto!important;padding:0!important;width:min(780px,calc(100% - 48px))!important;max-width:none!important;height:auto!important;max-height:min(86dvh,850px)!important;border:1px solid #dfe5eb!important;border-radius:8px!important;background:#fff!important;color:#182544;box-shadow:0 16px 64px #18254424;overflow:hidden!important;box-sizing:border-box}
+body.archive-page>dialog#archiveModal[open]{display:flex!important;flex-direction:column}
+#archiveModal::backdrop{background:rgba(17,27,45,.46)}
+#archiveModal .archive-modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:24px 32px 20px;border-bottom:1px solid #dfe5eb;flex:none}
+#archiveModal .archive-modal-head h2{font-size:25px!important;line-height:1.4;margin:0;overflow-wrap:anywhere}
+#archiveModalClose{flex:none;min-width:40px;min-height:40px;border:0;background:#f4f6f9;border-radius:4px;color:#182544;font-size:24px;line-height:1}
+#archiveModalBody{padding:24px 32px 32px;overflow-y:auto;overscroll-behavior:contain;min-height:0;min-width:0;color:#202020}
+#archiveModal .archive-modal-word{display:flex;align-items:center;justify-content:center;min-height:96px;padding:18px;background:#f4f6f9;color:#182544;font-size:34px;font-weight:650;text-align:center;overflow-wrap:anywhere;margin-bottom:20px}
+#archiveModal .archive-modal-section{padding:18px 0;border-bottom:1px solid #dfe5eb}
+#archiveModal .archive-modal-section h3{font-size:17px!important;margin:0 0 8px;color:#182544}
+#archiveModal p{line-height:1.8;margin:0 0 8px;overflow-wrap:anywhere}
+#archiveModal .archive-modal-example,#archiveModal .archive-modal-comparison{padding:16px 18px;margin-top:12px;background:#f5f7fa;border:0}
+#archiveModal .archive-modal-comparison{background:#f8f8f8}
+#archiveModal .archive-modal-dictionary{padding:12px 0;border-top:1px solid #dfe5eb}
+#archiveModal .archive-modal-link{display:inline-flex;align-items:center;min-height:40px;margin-right:18px;font-size:14px;color:#182544;font-weight:600}
+#archiveModal .archive-modal-link:hover,#archiveModal .archive-modal-related button:hover{color:#3468bd}
+#archiveModal .archive-modal-references{padding:12px 0}
+#archiveModal .archive-modal-related button,#archiveModal .archive-modal-retry{display:block;text-align:left;width:100%;padding:10px 0;border:0;background:transparent;color:#182544;font-size:14px}
+.archive-detail-page main#home>.archive-article{border:0!important;box-shadow:none!important;background:transparent!important;padding:40px 0 64px!important}
+@media(max-width:700px){body.archive-page>dialog#archiveModal{width:calc(100% - 24px)!important;max-height:90dvh!important}#archiveModal .archive-modal-head{padding:16px 20px;gap:12px}#archiveModal .archive-modal-head h2{font-size:20px!important}#archiveModalBody{padding:18px 20px 24px}#archiveModal .archive-modal-word{font-size:28px;min-height:80px}.archive-detail-page main#home>.archive-article{padding:24px 0 40px!important}}
+@media(prefers-reduced-motion:no-preference){#archiveModal[open]{animation:archive-modal-enter .18s ease-out}@keyframes archive-modal-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
