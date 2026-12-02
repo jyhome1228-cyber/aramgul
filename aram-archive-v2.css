@@ -41,3 +41,18 @@ body.archive-page>dialog#archiveModal[open]{display:flex!important;flex-directio
 .archive-detail-page main#home>.archive-article{border:0!important;box-shadow:none!important;background:transparent!important;padding:40px 0 64px!important}
 @media(max-width:700px){body.archive-page>dialog#archiveModal{width:calc(100% - 24px)!important;max-height:90dvh!important}#archiveModal .archive-modal-head{padding:16px 20px;gap:12px}#archiveModal .archive-modal-head h2{font-size:20px!important}#archiveModalBody{padding:18px 20px 24px}#archiveModal .archive-modal-word{font-size:28px;min-height:80px}.archive-detail-page main#home>.archive-article{padding:24px 0 40px!important}}
 @media(prefers-reduced-motion:no-preference){#archiveModal[open]{animation:archive-modal-enter .18s ease-out}@keyframes archive-modal-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
+
+/* U02 — compact archive cards, consistent editorial rhythm */
+.archive-page .archive-grid{align-items:stretch;gap:28px 24px}
+.archive-page .archive-entry{display:flex;flex-direction:column;min-width:0;padding:0 0 18px;cursor:pointer;border-bottom:1px solid #dfe5eb}
+.archive-page .archive-typography{aspect-ratio:16/6.3;min-height:0;padding:18px;font-size:clamp(23px,2.5vw,35px);flex:none;line-height:1.3}
+.archive-page .archive-entry:hover .archive-typography{background:#eaf0f7;color:#3468bd}
+.archive-page .archive-entry-body{display:flex;flex-direction:column;flex:1;min-width:0;padding:16px 0 0;gap:0}
+.archive-page .archive-entry .archive-category{margin:0 0 7px;font-size:12px}
+.archive-page .archive-entry h2{font-size:19px!important;line-height:1.5!important;min-height:2.85em;margin:0 0 8px}
+.archive-page .archive-entry h2 a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.archive-page .archive-entry .archive-excerpt{font-size:14px;line-height:1.65;min-height:3.3em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 0 10px}
+.archive-page .archive-entry .archive-related{align-self:flex-start;min-height:44px;margin-top:auto;padding:0;font-size:14px}
+.archive-page .archive-entry:focus-within .archive-typography{outline:2px solid #3468bd;outline-offset:2px}
+@media(max-width:1000px){.archive-page .archive-grid{gap:24px 20px}}
+@media(max-width:700px){.archive-page .archive-grid{gap:22px}.archive-page .archive-typography{aspect-ratio:16/6.3;font-size:clamp(23px,6.5vw,30px)}.archive-page .archive-entry h2{min-height:0;font-size:18px!important}.archive-page .archive-entry .archive-excerpt{min-height:0}.archive-page .archive-entry-body{padding-top:12px}}
