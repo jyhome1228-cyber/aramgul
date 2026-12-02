@@ -12,14 +12,14 @@
 <link rel="stylesheet" href="aram-design-system.css">
 <link rel="stylesheet" href="aram-mobile-a22.css">
 <link rel="stylesheet" href="./aram-recovery.css">
-<link rel="stylesheet" href="./aram-expression-search.css?v=1">
+<link rel="stylesheet" href="./aram-expression-search.css?v=2">
 </head>
 <body class="expression-search-page">
 <header><div class="header-inner"><a class="brand-link" href="./" aria-label="아람글 홈"><div class="mark"><img src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261031-130006-2026-10-31-9-51-35-4847c5f2.webp" width="98" height="77" alt="아람글 로고"></div></a><nav class="aram-nav" aria-label="주요 메뉴"><a class="aram-nav-item" href="./checker.html">맞춤법 검사</a><a class="aram-nav-item" aria-current="page" href="./expression.html">표현 검색</a><a class="aram-nav-item" href="./archive.html">표현 아카이브</a><a class="aram-nav-item" href="./abouts.html">아람글 소개</a></nav></div></header>
-<main id="home"><section class="page-intro"><h1>표현 검색</h1><p>헷갈리는 단어나 표현을 검색해 아람글에 등록된 설명과 연결된 사전 정보를 확인하세요.</p></section>
+<main id="home"><section class="page-intro"><h1>표현 검색</h1><p>단어의 뜻과 올바른 쓰임, 자주 혼동하는 표현을 알아보세요.</p></section>
 <section class="brand-intro" aria-label="아람글 소개"><img class="brand-intro-image" src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261018-113712-aramgeul-hero-final-v2-651207b6.webp" alt="" aria-hidden="true"><div class="brand-intro-copy"><div class="brand-intro-wordmark">ARAMGEUL</div><p>한국어의 맞춤법과 표현을 정확하게</p></div></section>
 
-<section class="card expression-card" id="expression" aria-labelledby="expressionTitle">
+<section class="card expression-card" id="expression" aria-label="표현 검색">
   <div class="expression-head">
     <div>
       <div class="expression-title" id="expressionTitle">표현 검색</div>
@@ -30,7 +30,7 @@
     <input id="expressionQuery" type="search" maxlength="80" autocomplete="off" placeholder="예: 늘이다, 부치다, 왠지, 할 수" aria-label="검색할 표현">
     <button id="expressionSearchButton" type="submit"><svg class="search-button-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>검색</button>
   </form>
-  <div class="expression-hint">등록 표현의 뜻과 예문을 확인할 수 있습니다. 등록되지 않은 단어는 공식 사전에서 검색할 수 있습니다.</div><div class="expression-quick" aria-label="추천 표현"><button type="button" data-expression="늘이다">늘이다</button><button type="button" data-expression="부치다">부치다</button><button type="button" data-expression="왠지">왠지</button><button type="button" data-expression="할 수">할 수</button><button type="button" data-expression="돼요">돼요</button><button type="button" data-expression="며칠">며칠</button></div>
+  <div class="expression-hint">아람글 자체 표현 자료 60개 · 전체 국어사전 데이터는 아직 연동되지 않았습니다.</div><div class="expression-quick" aria-label="추천 표현"><button type="button" data-expression="늘이다">늘이다</button><button type="button" data-expression="부치다">부치다</button><button type="button" data-expression="왠지">왠지</button><button type="button" data-expression="할 수">할 수</button><button type="button" data-expression="돼요">돼요</button><button type="button" data-expression="며칠">며칠</button></div>
   <div class="expression-results" id="expressionResults" aria-live="polite"></div>
 </section>
 
@@ -84,6 +84,6 @@
   <p class="guide-disclaimer">자동 결과는 문맥에 따라 달라질 수 있으므로 중요한 문장은 근거와 함께 확인해 주세요.</p>
   <button class="guide-confirm" type="button" id="confirmGuide">시작하기</button>
 </dialog>
-<script src="./aram-expression-search.js?v=1"></script>
+<script src="./aram-expression-search.js?v=2"></script>
 </body>
 </html>
