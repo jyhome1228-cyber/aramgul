@@ -222,3 +222,13 @@ body>.site-footer .footer-nav-group a:hover{color:#3468bd!important;text-decorat
 #result .checker-findings .checker-summary{font-size:17px;margin:24px 0 12px}
 @media(max-width:1000px){#result[data-ready=true] .checker-highlight-preview{margin-top:0!important}}
 @media(max-width:700px){#result[data-ready=true] .checker-highlight-preview{height:260px;min-height:260px}}
+
+/* Shared 1440px editorial grid: header, body and footer share identical outer edges. */
+:root{--aram-content-width:1440px!important;--aram-gutter:48px!important}
+html body>header>.header-inner,html body>main,html body>main#home,html body>main.page-main,html body>footer.site-footer>.footer-inner{width:min(var(--aram-content-width),calc(100% - var(--aram-gutter) - var(--aram-gutter)))!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
+html body>header,html body>footer.site-footer{padding-left:0!important;padding-right:0!important}
+html body>main#home>.a20-hero,html body>main#home>.a20-meta,html body>main#home>.a20-section,html body>main#home>.home-feature-section{width:100%!important;max-width:100%!important;margin-inline:0!important;padding-inline:0!important}
+html body>header .brand-link{justify-content:flex-start!important}
+html body>header nav.aram-nav{justify-content:flex-end!important}
+@media(max-width:1000px){:root{--aram-gutter:32px!important}}
+@media(max-width:700px){:root{--aram-gutter:16px!important}html body>header nav.aram-nav{justify-content:center!important;flex-wrap:wrap!important;gap:12px 20px!important}}
