@@ -232,3 +232,23 @@ html body>header .brand-link{justify-content:flex-start!important}
 html body>header nav.aram-nav{justify-content:flex-end!important}
 @media(max-width:1000px){:root{--aram-gutter:32px!important}}
 @media(max-width:700px){:root{--aram-gutter:16px!important}html body>header nav.aram-nav{justify-content:center!important;flex-wrap:wrap!important;gap:12px 20px!important}}
+
+/* T04/T05: compact, responsive correction controls and honest inspection states */
+#result .checker-choice-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;width:100%;margin-top:8px}
+#result .checker-choice-state{margin-right:auto;color:#596273;font-size:12px;line-height:1.5}
+#result .checker-choice-actions button{font:inherit;font-size:13px;line-height:1.4;min-height:36px;padding:7px 12px;border:1px solid #182544;border-radius:4px;background:#182544;color:#fff;cursor:pointer;white-space:nowrap}
+#result .checker-choice-actions .checker-choice-exclude,#result [data-choice-state=applied] .checker-choice-apply{background:#fff;color:#182544;border-color:#ccd3dd}
+#result .checker-choice-actions button:hover:not(:disabled){box-shadow:inset 0 0 0 1px #182544}
+#result .checker-choice-actions button:focus-visible{outline:2px solid #3468bd;outline-offset:2px}
+#result .checker-choice-actions button:disabled{opacity:.45;cursor:not-allowed}
+#result [data-choice-state=excluded] .checker-change{color:#687385}
+#result [data-choice-state=applied] .checker-choice-state{color:#194c9b}
+#result .checker-outcome{padding:14px 0;border-bottom:1px solid #e1e5eb}
+#result .checker-outcome-title{display:block;font-size:15px;font-weight:650;color:#182544;line-height:1.5}
+#result .checker-outcome-copy{font-size:13px;line-height:1.65;color:#495567;margin:5px 0 0;overflow-wrap:anywhere}
+#result .checker-outcome.is-limited .checker-outcome-title{color:#795510}
+#result .checker-scope-details{margin:12px 0;font-size:12px;color:#596273}
+#result .checker-scope-details summary{cursor:pointer;min-height:28px;line-height:28px}
+#result .checker-scope-details .checker-scope{margin:4px 0 8px}
+#result .checker-change,#result .checker-alternative,#result .checker-correction p{max-width:100%;overflow-wrap:anywhere;word-break:normal}
+@media(max-width:700px){#result .checker-choice-actions button{min-height:44px;padding:9px 12px}#result .checker-choice-actions{gap:6px}#result .checker-outcome-title{font-size:14px}}
